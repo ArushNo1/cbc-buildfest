@@ -1,6 +1,6 @@
-# Team 17 · EveryMind BuildFest (internal working repo)
+# Team 17 · EveryMind BuildFest
 
-Private working repo for the EveryMind 988-training survey case. **This is not a deliverable.** Final files are assembled in `submission/` (see `docs/requirements.md`).
+Team 17's submission for the EveryMind 988-training survey case. The final files are in `submission/` (see `docs/requirements.md`); the rest of the repo is the code and notes behind them. Row-level survey data is not included.
 
 Agents and humans: read `CLAUDE.md` first.
 
